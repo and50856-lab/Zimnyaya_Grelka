@@ -16,7 +16,9 @@ jobs:
           distribution: temurin
           java-version: "17"
 
-      - uses: android-actions/setup-android@v3
+      - uses: android-actions/setup-android@v4
+        with:
+          packages: "platform-tools,build-tools;34.0.0,platforms;android-34"
 
       - name: Generate Gradle Wrapper if missing
         run: |
